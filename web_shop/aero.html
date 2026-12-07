@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotoshark Shop | Скидки</title>
+<link rel="stylesheet" href="assets/bootstrap.min.css">
+<link rel="stylesheet" href="assets/katex.min.css">
+<link rel="icon" type="image/webp" href="/assets/favicon.webp">
+</head>
+<body data-page="aero">
+<nav class="navbar navbar-expand-md bg-body-tertiary border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="/">Kotoshark Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Меню"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="nav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="/">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link active" href="/aero">Скидки</a></li>
+        <li class="nav-item"><a class="nav-link" href="/cart">Корзина <span class="badge text-bg-secondary" id="cart-count">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5">
+  <h1 class="h3 mb-2">Скидка 100% за аэродинамику</h1>
+  <p class="text-body-secondary">Наш плюшевый котоакул падает с полки с постоянной скоростью. Посчитайте, сколько мощности воздух забирает у него в полёте, и получите купон на полную скидку.</p>
+
+  <div class="row g-4 mb-4">
+    <div class="col-md-5"><img class="img-fluid rounded" src="assets/catshark.webp" alt="Плюшевый котоакул в голубом капюшоне"></div>
+    <div class="col-md-7">
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle">
+          <thead><tr><th>Параметр</th><th>Обозначение</th><th>Значение</th></tr></thead>
+          <tbody>
+            <tr><td>Масса котоакулы</td><td>m</td><td>0,6 кг</td></tr>
+            <tr><td>Площадь лобового сечения</td><td>A</td><td>0,05 м²</td></tr>
+            <tr><td>Коэффициент сопротивления</td><td>C<sub>d</sub></td><td>0,5</td></tr>
+            <tr><td>Плотность воздуха</td><td>ρ</td><td>1,2 кг/м³</td></tr>
+            <tr><td>Ускорение свободного падения</td><td>g</td><td>10 м/с²</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="h6">Модель с разных сторон</h2>
+  <p class="text-body-secondary small">Площадь лобового сечения уже посчитана по этим фото.</p>
+  <div class="row g-3 mb-4">
+    <div class="col-md-4"><img class="img-fluid rounded" src="assets/catshark2.webp" alt="Вышитый глаз и зубы капюшона"></div>
+    <div class="col-md-4"><img class="img-fluid rounded" src="assets/catshark3.webp" alt="Вид снизу"></div>
+    <div class="col-md-4"><img class="img-fluid rounded" src="assets/catshark4.webp" alt="Вид сбоку"></div>
+  </div>
+
+  <div class="card mb-3"><div class="card-body">
+    <h2 class="h6">Шаг 1. Установившаяся скорость падения</h2>
+    <p class="text-body-secondary mb-0">Сила тяжести уравновешена силой сопротивления воздуха.</p>
+    <div data-tex="v=\sqrt{\frac{2mg}{\rho\, C_d\, A}}"></div>
+  </div></div>
+  <div class="card mb-3"><div class="card-body">
+    <h2 class="h6">Шаг 2. Динамическое давление</h2>
+    <div data-tex="q=\frac{\rho v^{2}}{2}"></div>
+  </div></div>
+  <div class="card mb-3"><div class="card-body">
+    <h2 class="h6">Шаг 3. Сила сопротивления</h2>
+    <div data-tex="F=q\, C_d\, A"></div>
+  </div></div>
+  <div class="card mb-4"><div class="card-body">
+    <h2 class="h6">Шаг 4. Мощность, которую воздух забирает у котоакулы (в ваттах)</h2>
+    <div data-tex="P=F\cdot v"></div>
+  </div></div>
+
+  <h2 class="h5">Получить купон</h2>
+  <form id="f" class="row g-2">
+    <div class="col"><input type="text" id="p" class="form-control" placeholder="P, Вт" autocomplete="off"></div>
+    <div class="col-auto"><button class="btn btn-primary" type="submit">Проверить</button></div>
+  </form>
+  <div id="result" role="alert"></div>
+</main>
+
+<footer class="text-center text-body-secondary small py-4 border-top">Kotoshark Shop. Странные вещи, зубы в комплекте.</footer>
+<script src="assets/bootstrap.bundle.min.js"></script>
+<script src="assets/katex.min.js"></script>
+<script src="assets/secrets.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>

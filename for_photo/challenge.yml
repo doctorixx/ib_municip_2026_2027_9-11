@@ -1,0 +1,18 @@
+name: "Акулье селфи в трафике"
+author: "Команда CTF"
+category: Forensics
+description: |-
+  Котоакулы сидят в кафе. Кто-то из них снял сетевой дамп, но в сети в тот момент творился полный хаос.
+
+  5 охранников скачивают торренты - подумали все.
+
+  Найдите фото, в котором есть флаг, и достаньте его. Формат: `vsosh{...}`.
+attribution: "Команда CTF"
+value: 15
+type: standard
+flags:
+  - "vsosh{0g0_ph0to_i_tel}"
+files:
+  - "traffic.pcap"
+state: visible
+version: "0.1"

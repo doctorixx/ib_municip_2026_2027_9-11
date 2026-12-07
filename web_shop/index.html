@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotoshark Shop | Странные вещи</title>
+<link rel="stylesheet" href="assets/bootstrap.min.css">
+<link rel="icon" type="image/webp" href="/assets/favicon.webp">
+</head>
+<body data-page="catalog">
+<nav class="navbar navbar-expand-md bg-body-tertiary border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="/">Kotoshark Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Меню"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="nav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="/">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="/aero">Скидки</a></li>
+        <li class="nav-item"><a class="nav-link" href="/cart">Корзина <span class="badge text-bg-secondary" id="cart-count">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="bg-body-tertiary py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-md-5"><img class="img-fluid rounded" src="assets/catshark.webp" alt="Плюшевый котоакула в голубом капюшоне"></div>
+      <div class="col-md-7">
+        <h1 class="display-6 fw-bold">Новая коллекция странных вещей</h1>
+        <p class="lead">Одежда, воздух, интегралы и кое-что ещё.</p>
+        <p class="text-body-secondary">Всё для котоакул и тех, кто их любит. Бесплатная доставка по всем океанам. Возврат в течение 14 дней, если вещь вам не по плавнику. Скидки спрятаны в разделе «Скидки», решайте и экономьте.</p>
+        <a class="btn btn-primary" href="#catalog">В каталог</a>
+        <a class="btn btn-outline-secondary" href="/aero">Получить скидку</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container py-5">
+  <h2 class="h4 border-bottom pb-2 mb-4">Каталог</h2>
+  <div class="row g-3" id="catalog"></div>
+
+  <h2 class="h4 border-bottom pb-2 mb-4 mt-5">Фото с примерки</h2>
+  <div class="row g-3">
+    <div class="col-md-4"><img class="img-fluid rounded" src="assets/catshark2.webp" alt="Вышитый глаз и зубы капюшона"></div>
+    <div class="col-md-4"><img class="img-fluid rounded" src="assets/catshark3.webp" alt="Вид снизу"></div>
+    <div class="col-md-4"><img class="img-fluid rounded" src="assets/catshark4.webp" alt="Вид сбоку"></div>
+  </div>
+</main>
+
+<footer class="text-center text-body-secondary small py-4 border-top">Kotoshark Shop. Странные вещи, зубы в комплекте.</footer>
+<script src="assets/bootstrap.bundle.min.js"></script>
+<script src="assets/secrets.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>

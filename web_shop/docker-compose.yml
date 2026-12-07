@@ -1,0 +1,6 @@
+services:
+  shop:
+    build: .
+    ports:
+      - "18080:8080"
+    restart: unless-stopped

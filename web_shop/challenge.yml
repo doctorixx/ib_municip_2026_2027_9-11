@@ -1,0 +1,17 @@
+name: "Kotoshark Shop"
+author: "Команда CTF"
+category: Web
+description: |-
+  Интернет-магазин котоакул продаёт странные вещи: банку океанского воздуха, зонт для рыб, интеграл в рамке и кое-что ещё. Один товар стоит очень дорого, а на странице Скидки обещают скидку 100% за правильный расчёт аэродинамики. В СССР такое считали в детском саде, я думаю вы справитесь.
+
+  Купите товар «Флаг». Формат флага: `vsosh{...}`.
+attribution: "Команда CTF"
+value: 15
+type: standard
+flags:
+  - "vsosh{c4t_sh4rk_aer0_120w}"
+image: "."
+protocol: http
+connection_info: "https://vsosh.neimark-it.ru:443/tasks/shop/"
+state: visible
+version: "0.1"

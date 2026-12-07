@@ -1,0 +1,16 @@
+name: "Котоакулий обед"
+author: "Команда CTF"
+category: Reverse
+description: |-
+  Котоакула спрятала пароль от своей кормушки в маленькой программе. Запустите проверяльщик или изучите его в Ghidra и восстановите флаг.
+
+  Формат флага: `vsosh{...}`.
+attribution: "Команда CTF"
+value: 10
+type: standard
+flags:
+  - "vsosh{kot0akula_lyubit_rybku}"
+files:
+  - "dist/checker"
+state: visible
+version: "0.1"

@@ -1,0 +1,17 @@
+name: "Резюме БульБуль Буль де Мур"
+author: "Команда CTF"
+category: Web
+description: |-
+  Котоакула БульБуль Буль де Мур выложила своё резюме с портфолио. Говорят, что рядом с сайтом лежит файл `/flag.txt`. Достаньте его......... Для решения задачи допускается использование методов термального криптоанализа (шутка).
+
+  Формат флага: `vsosh{...}`.
+attribution: "Команда CTF"
+value: 15
+type: standard
+flags:
+  - "vsosh{c4t_sh4rk_tr4v3rs4l_d1ves_d33p}"
+image: "."
+protocol: http
+connection_info: "https://vsosh.neimark-it.ru:443/tasks/portfolio/"
+state: visible
+version: "0.1"

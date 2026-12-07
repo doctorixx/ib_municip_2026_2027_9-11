@@ -1,0 +1,16 @@
+name: "Сдвиг прилива"
+author: "Команда CTF"
+category: Reverse
+description: |-
+  Котоакула нашла старый терминал маяка. Код доступа проходит через перестановку битов, циклические сдвиги и цепочку проверок.
+
+  Восстановите код доступа. Формат флага: `vsosh{...}`.
+attribution: "Команда CTF"
+value: 15
+type: standard
+flags:
+  - "vsosh{sh1ft_th3_t1d3}"
+files:
+  - "dist/checker"
+state: visible
+version: "0.1"

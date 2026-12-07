@@ -1,0 +1,18 @@
+[config]
+url = <REDACTED>
+access_token = <REDACTED>
+
+[challenges]
+network = network
+for_logs = for_logs
+for_photo = for_photo
+web_portfolio = web_portfolio
+web_shop = web_shop
+szi_entry = szi_entry
+szi_command = szi_command
+szi_vector = szi_vector
+rev_plain = rev_plain
+rev_xor = rev_xor
+rev_shift = rev_shift
+admin_process = admin_process
+admin_storage = admin_storage

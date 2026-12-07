@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotoshark Shop | Корзина</title>
+<link rel="stylesheet" href="assets/bootstrap.min.css">
+<link rel="icon" type="image/webp" href="/assets/favicon.webp">
+</head>
+<body data-page="cart">
+<nav class="navbar navbar-expand-md bg-body-tertiary border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="/">Kotoshark Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Меню"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="nav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="/">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="/aero">Скидки</a></li>
+        <li class="nav-item"><a class="nav-link active" href="/cart">Корзина <span class="badge text-bg-secondary" id="cart-count">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5">
+  <h1 class="h3 mb-4">Корзина</h1>
+  <div class="table-responsive">
+    <table class="table align-middle">
+      <thead><tr><th>Товар</th><th class="text-end">Цена</th><th></th></tr></thead>
+      <tbody id="items"></tbody>
+    </table>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-6">
+      <h2 class="h6">Купон</h2>
+      <form id="cf" class="row g-2">
+        <div class="col"><input type="text" id="code" class="form-control" placeholder="Код купона" autocomplete="off"></div>
+        <div class="col-auto"><button class="btn btn-outline-primary" type="submit">Применить</button></div>
+      </form>
+      <div id="cres"></div>
+    </div>
+    <div class="col-md-6">
+      <ul class="list-group mb-3">
+        <li class="list-group-item d-flex justify-content-between"><span>Сумма</span><span id="sum">0 ₽</span></li>
+        <li class="list-group-item d-flex justify-content-between"><span>Скидка</span><span id="discount">0%</span></li>
+        <li class="list-group-item d-flex justify-content-between fw-bold"><span>Итого</span><span id="total">0 ₽</span></li>
+      </ul>
+      <button class="btn btn-primary w-100" id="checkout">Оформить заказ</button>
+      <div id="result" role="alert"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="text-center text-body-secondary small py-4 border-top">Kotoshark Shop. Странные вещи, зубы в комплекте.</footer>
+<script src="assets/bootstrap.bundle.min.js"></script>
+<script src="assets/secrets.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>

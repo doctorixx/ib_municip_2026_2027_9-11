@@ -1,0 +1,16 @@
+name: "Приливный шифр"
+author: "Команда CTF"
+category: Reverse
+description: |-
+  Котоакула заперла журнал приливов за кодовым словом. На руках только исполняемый файл для Linux x86_64: он знает ответ, но не показывает его напрямую.
+
+  Восстановите кодовое слово. Формат флага: `vsosh{...}`.
+attribution: "Команда CTF"
+value: 15
+type: standard
+flags:
+  - "vsosh{sh4rk_w4tch3s_th3_x0r_t1d3}"
+files:
+  - "dist/checker"
+state: visible
+version: "0.1"
